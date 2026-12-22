@@ -7,7 +7,7 @@ name = "ownCloud"
 description.en = "Online storage, file sharing platform"
 description.fr = "Stockage en ligne, plateforme de partage de fichiers"
 
-version = "8.2.4~ynh1"
+version = "9.0.0~ynh1"
 
 maintainers = ["eric_G"]
 
@@ -53,14 +53,14 @@ ram.runtime = "50M"
 [resources]
 
     [resources.sources.main]
-    amd64.url = "https://github.com/owncloud/ocis/releases/download/v8.2.4/ocis-8.2.4-linux-amd64"
-    amd64.sha256 = "7e2e53f2eef22d0ae4591535dcdb03d08f7b996d70b11aec0b8349e32d0e3ed5"
-    arm64.url = "https://github.com/owncloud/ocis/releases/download/v8.2.4/ocis-8.2.4-linux-arm64"
-    arm64.sha256 = "f5330a994239b7164386251c34b791a68c89444ff0b14f31619b0485c5c04a0c"
-    armhf.url = "https://github.com/owncloud/ocis/releases/download/v8.2.4/ocis-8.2.4-linux-arm"
-    armhf.sha256 = "bc64dca65590f66d86988999b7db24e8a08cedf9da47ef25881428d75d85bea6"
-    i386.url = "https://github.com/owncloud/ocis/releases/download/v8.2.4/ocis-8.2.4-linux-386"
-    i386.sha256 = "9624f7866a220c684359f3fb862a8cf6c222edfb0a86499516925d808a924b8d"
+    amd64.url = "https://github.com/owncloud/ocis/releases/download/v9.0.0/ocis-9.0.0-linux-amd64"
+    amd64.sha256 = "51c40f38937eacae54e225d73ca421bfe4bd58a49e62dc98a7e34b54b14cbf38"
+    arm64.url = "https://github.com/owncloud/ocis/releases/download/v9.0.0/ocis-9.0.0-linux-arm64"
+    arm64.sha256 = "fbf675e3dff15d48d15b63746c816e661fc92af056d98dab7086851be7217d40"
+    armhf.url = "https://github.com/owncloud/ocis/releases/download/v9.0.0/ocis-9.0.0-linux-arm"
+    armhf.sha256 = "7349d8973774390beb6c65fbbf80a23b6077609842ebd568ed7c3691d76bb7de"
+    i386.url = "https://github.com/owncloud/ocis/releases/download/v9.0.0/ocis-9.0.0-linux-386"
+    i386.sha256 = "83f79552f305800e8932bf00ee2af54ee1beadf9f0b1493d67107d543a5e376f"
     in_subdir = false
     rename = "ocis"
 
